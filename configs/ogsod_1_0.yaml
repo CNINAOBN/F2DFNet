@@ -1,0 +1,15 @@
+# Replace path with the absolute path to your local OGSOD-1.0 dataset.
+# The 3,667-pair paper test split is stored under val in this dataset layout.
+path: OGSOD-1.0
+train: rgb/images/train
+val: rgb/images/val
+test: rgb/images/val
+train1: sar/images/train
+val1: sar/images/val
+test1: sar/images/val
+
+names:
+  0: bridge
+  1: harbor
+  2: oil_tank
+  3: playground

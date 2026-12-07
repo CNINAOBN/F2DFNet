@@ -1,0 +1,17 @@
+# Replace path with the absolute path to your local M4-SAR dataset.
+# The two images in a pair must have the same filename stem.
+path: M4-SAR
+train: optical/images/train
+val: optical/images/val
+test: optical/images/test
+train1: sar/images/train
+val1: sar/images/val
+test1: sar/images/test
+
+names:
+  0: bridge
+  1: harbor
+  2: oil_tank
+  3: playground
+  4: airport
+  5: wind_turbine

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite F2DFNet using this metadata."
+title: "F2DFNet: Frequency Feature Decomposition and Fusion Network With Differential Feature Enhancement for Optical–SAR Oriented Object Detection"
+type: software
+authors:
+  - given-names: Guohui
+    family-names: Zhang
+  - given-names: Wencong
+    family-names: Wu
+  - given-names: Hengyi
+    family-names: Sun
+  - given-names: Qingsen
+    family-names: Yan
+  - given-names: Xiuwei
+    family-names: Zhang
+repository-code: "https://github.com/CNINAOBN/F2DFNet"

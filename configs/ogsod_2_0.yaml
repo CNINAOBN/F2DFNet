@@ -1,0 +1,14 @@
+# Replace path with the absolute path to your local OGSOD-2.0 dataset.
+path: OGSOD-2.0
+train: rgb/train/images
+val: rgb/val/images
+test: rgb/test/images
+train1: sar/train/images
+val1: sar/val/images
+test1: sar/test/images
+
+names:
+  0: bridge
+  1: harbor
+  2: oil_tank
+  3: playground
